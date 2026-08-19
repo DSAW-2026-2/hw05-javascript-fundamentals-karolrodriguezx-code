@@ -2,6 +2,7 @@
 
 **Week 5 · DSAW · Universidad de La Sabana**
 
+KAROL DAYANNE RODRIGUEZ GONZALEZ:  https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-karolrodriguezx-code/
 ## Objective
 
 Add real interactivity to your project page using **vanilla JavaScript** — no libraries, no frameworks.
